@@ -1,0 +1,4 @@
+
+2026-03-19T14:45:47.330282+0530 | INFO | MARKET ORDER REQUEST: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-03-19T14:45:48.198099+0530 | INFO | MARKET ORDER RESPONSE: {'code': -2014, 'msg': 'API-key format invalid.'}
+2026-03-19T14:45:48.198909+0530 | WARNING | MARKET ORDER ERROR RESPONSE: {'code': -2014, 'msg': 'API-key format invalid.'}
